@@ -1,46 +1,53 @@
-## Figure <a name="figure"></a>
+## Figure
 One grouping of images, graphs, and illustrations that are grouped together and share one block of caption text.
 <div><img src="uploads/3f7a4f78c49b22c7579eed90480da1ec/image.png" align="middle" /></div>
 
-## Subfigure <a name="subfigure"></a>
+## Subfigure
 Any images, graphs, or illustrations contained within a [figure](#figure).
 <div><img src="uploads/2a68212dfec42b981461923995e4bbe2/image.png" align="middle" /></div>
 
-## Child Image <a name="child"></a>
-An Image contained within a [master](#master) image. Could be a [dependent](#dependent) or [inset](#inset) image. 
+## Child Image
+An Image contained within a [master](#master-image) image.
+Could be a [dependent](#dependent-image) or [inset](#inset-image) image. 
 
-## Master Image <a name="master"></a>
-The global image that a primary [subfigure label](#subfigurelabel) is referencing. Can include multiple [dependent](#dependent) or [inset](#inset) images. In other words, the largest “super” image clearly associated with the neighboring subfigure label that captures all images the primary subfigure label refers to. In a [figure](#figure) with no subfigure labels, the entire figure is a master image. 
+## Master Image
+The global image that a primary [subfigure label](#subfigure-label) is referencing.
+Can include multiple [dependent](#dependent-image) or [inset](#inset-image) images.
+In other words, the largest “super” image clearly associated with the neighboring subfigure label that captures all images the primary subfigure label refers to.
+In a [figure](#figure) with no subfigure labels, the entire figure is a master image. 
 <div><img src="uploads/2d5e25a475b3417f040d4f3ae0925a58/image.png" align="middle" /></div>
 
-## Dependent Image <a name="dependent"></a>
-A “sub” image contained within the bounds of its [master image](#master) that is *not* integrated into the content of another image. Occurs when one primary [subfigure label](#subfigurelabel) refers to multiple [subfigures](#subfigure). Always within a master image with a [classification](#classifications) of 'Parent'. 
+## Dependent Image
+A “sub” image contained within the bounds of its [master image](#master-image) that is *not* integrated into the content of another image.
+Occurs when one primary [subfigure label](#subfigure-label) refers to multiple [subfigures](#subfigure).
+Always within a master image with a [classification](#classifications) of 'Parent'. 
 <div><img src="uploads/eda37a0f2de801e686605597e8829a85/image.png" align="middle" /></div>
 
-## Inset Image <a name="inset"></a>
-A “sub” image contained within the bounds of its [master image](#master) that *is* integrated (inset) into
+## Inset Image
+A “sub” image contained within the bounds of its [master image](#master-image) that *is* integrated (inset) into
 the content another image. Usually overlays another image. Its master image could have any [classification](#classifications).
 
 <div><img src="uploads/86125178a52c3219fce1e7902b413b54/image.png" align="middle" /></div>
 
-## Subfigure Label <a name="subfigurelabel"></a>
-A classifying name (most often a single letter or number) applying to a [master](#master) or [dependent](#dependent) image within the [figure](#figure). A primary subfigure label refers to master images, while secondary subfigure labels refer to dependent images. 
+## Subfigure Label
+A classifying name (most often a single letter or number) applying to a [master](#master-image) or [dependent](#dependent-image) image within the [figure](#figure). A primary subfigure label refers to master images, while secondary subfigure labels refer to dependent images. 
 
-## Scale Bar Label <a name="scalebarlabel"></a>
+## Scale Bar Label
 The length associated with the scale bar line provided (i.e. 10 nm).
 
-## Scale Bar Line <a name="scalebarline"></a>
+## Scale Bar Line
 The bar or line providing a visual indication of size in the image.
 
-## Classifications <a name="classifications"></a>
+## Classifications
 
 Each image is classified as one of the following:
 
-- **Parent:** An [master](#master) that contains multiple [dependent](#dependent) images (i.e. the content cannot be described by a single class because the master itself contains several dependents). If the image in question
-is a master image with an [inset](#inset) and no dependents, the master is not a Parent, as it can be categorized according to one of the other classes provided.
+- **Parent:** A [master](#master-image) that contains multiple [dependent](#dependent-image) images (i.e. the content cannot be described by a single class because the master itself contains several dependents).
+- If the image in question
+is a master image with an [inset](#inset-image) and no dependents, the master is not a Parent, as it can be categorized according to one of the other classes provided.
 
 - **Microscopy:** A digital image that was obtained from a microscope (has appearance of an object and often
-has a [scale bar label](#scalebarlabel) that contains a “real space” measurement unit such as mm, um, nm, Å, etc.)
+has a [scale bar label](#scale-bar-label) that contains a “real space” measurement unit such as mm, um, nm, Å, etc.)
 
 - **Diffraction:** A digital image that was obtained from a microscope (has a grid-like pattern of geometrically
 arranged bright dots and often contains a “reciprocal space” measurement such as 1/nm, 1/Å, etc, where the familiar unit appears in the denominator of a fraction.)
